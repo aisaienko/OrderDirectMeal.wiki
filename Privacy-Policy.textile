@@ -1,4 +1,4 @@
-`<style>
+<style>
   [data-custom-class='body'], [data-custom-class='body'] * {
           background: transparent !important;
         }
@@ -55,4 +55,4 @@ The app helps to choose the products from available menu and calculate number of
       }
     </style>
       </div>
-      `
+      
